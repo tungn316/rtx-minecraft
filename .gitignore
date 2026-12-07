@@ -67,3 +67,11 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+
+# Dear ImGui saves window positions here (in whatever folder you run from)
+imgui.ini
+
+# Your own local CMake presets (CMakePresets.json is the shared one)
+CMakeUserPresets.json
+
+imgui.ini
